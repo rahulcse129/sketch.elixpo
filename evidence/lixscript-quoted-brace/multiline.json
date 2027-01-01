@@ -1,0 +1,12 @@
+{
+  "variant": "multiline",
+  "pass": true,
+  "source": "text note at 10, 20 {\n  content: \"Hello } world\"\n  fontSize: 24\n}",
+  "props": {
+    "content": "Hello } world",
+    "fontSize": 24
+  },
+  "errors": [],
+  "parserBlob": "195899ae6ea98e3bca0c7ef07db48621d8015606",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/142.0.0.0 Safari/537.36"
+}
